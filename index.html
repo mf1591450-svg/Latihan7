@@ -19,7 +19,7 @@
      }
      .container {
        width: 300px;
-       height: 300px;
+       height: 500px;
        margin: auto;
        background:#2BC5FF;
        padding: 20px;
@@ -33,12 +33,17 @@
        display: block;
        margin: 10px 0 5px;
      }
-     input select{
+     input, select, button{
        width: 100%;
        padding: 8px;
        margin-bottom: 15px;
        border: 1px solid ##05F61AA6;
        border-radius border-box;
+     }
+     button {
+       background: #F6058BA6;
+       color: white;
+       
      }
   </style>
 </head>
@@ -56,6 +61,16 @@
          <option value="">Xl RPL</option>
          <option value="">Xll RPL</option>
        </select>
+       
+       <label for="">Nomor HP</label>
+       <input type="tekt" name="hp" id="">
+       <label for="">paket study tour</label>
+       <select name"paket" id"">
+          <option value="">Paket A - Bandung</option>
+          <option value="">Paket B - Yogyakarta</option>
+          <option value="">Paket C - Bali</option>
+       </select>
+       <button type="submit">Daftar Tour</button>
      </form>
    </div>
  
